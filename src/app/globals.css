@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-public-sans);
+  --font-display: var(--font-marcellus);
+}
+
+/* Palette taken from Ana's LinkedIn banner: night navy + engraved gold. */
+@theme {
+  --color-noche: #0c1b33;      /* hero, bands, dark background */
+  --color-noche-2: #13284a;    /* raised surfaces on dark */
+  --color-marino: #1f3a5f;     /* headings on light */
+  --color-oro: #c6a15b;        /* line art and rules only (low contrast on light) */
+  --color-oro-claro: #e4cf9c;  /* gold text on dark */
+  --color-oro-oscuro: #7d5f27; /* gold text on light (AA on papel) */
+  --color-papel: #f4f6f9;      /* cool paper, light background */
+  --color-tinta: #16233a;      /* body text on light */
+  --color-niebla: #55657c;     /* secondary text on light */
+  --color-bruma: #aab7c9;      /* secondary text on dark */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-papel text-tinta antialiased dark:bg-noche dark:text-[#dfe5ee];
+}
+
+::selection {
+  @apply bg-oro/30 text-noche dark:text-white;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-oro);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------------------------------------------------------------------------
+   The one orchestrated moment: the gold line art (courthouse → skyline) draws
+   itself once on load. Every stroke uses pathLength="1".
+   --------------------------------------------------------------------------- */
+.line-art .draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 1.6s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+  animation-delay: calc(var(--d, 0) * 1ms + 200ms);
+}
+
+.line-art .dot {
+  opacity: 0;
+  animation: appear 0.4s ease-out forwards;
+  animation-delay: calc(var(--d, 0) * 1ms + 200ms);
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes appear {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Theme switch: circular reveal handled in theme-toggle.tsx */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .line-art .draw,
+  .line-art .dot {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}

@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "title": "Ana María Gómez Rivera | Derecho",
+  "description": "Estudiante de último semestre de Derecho en la Universidad de los Andes, con interés en derecho comercial, corporativo, tributario y público."
+ },
+ "nav": {
+  "about": "Perfil",
+  "experience": "Experiencia",
+  "thesis": "Tesis",
+  "education": "Formación",
+  "certifications": "Certificaciones",
+  "skills": "Habilidades",
+  "contact": "Contacto"
+ },
+ "a11y": {
+  "toggleTheme": "Cambiar entre modo claro y oscuro",
+  "switchLanguage": "Cambiar idioma",
+  "openMenu": "Abrir menú",
+  "closeMenu": "Cerrar menú",
+  "photoOf": "Foto de Ana María Gómez Rivera",
+  "skipToContent": "Saltar al contenido"
+ },
+ "hero": {
+  "role": "Estudiante de último semestre de Derecho, Universidad de los Andes",
+  "intro": "Me preparo para ejercer en derecho comercial, corporativo, tributario y público.",
+  "location": "Bogotá, Colombia",
+  "ctaCv": "Descargar CV",
+  "ctaContact": "Escribirme"
+ },
+ "about": {
+  "title": "Perfil",
+  "paragraphs": [
+   "Soy estudiante de último semestre de Derecho en la Universidad de los Andes, con énfasis en derecho tributario, derecho societario, derecho público y propiedad industrial. Mi interés profesional está en el derecho comercial, corporativo, tributario y público.",
+   "Hice mi práctica durante un año en el Consultorio Jurídico de la Universidad, en el área de familia, y complementé mi formación con un Diplomado en Derecho Tributario de la Pontificia Universidad Javeriana Cali y con el curso Finanzas para Abogados, en el que aprendí a analizar e interpretar estados financieros.",
+   "Me caracterizan el pensamiento crítico y analítico, el rigor en la investigación jurídica y la comunicación asertiva. Hablo inglés, que perfeccioné estudiando en Brisbane, Australia, y francés (DELF B2)."
+  ]
+ },
+ "experience": {
+  "title": "Experiencia",
+  "items": [
+   {
+    "org": "Consultorio Jurídico",
+    "institution": "Universidad de los Andes",
+    "role": "Estudiante en práctica, área de familia",
+    "dates": "Ene. 2025 – ene. 2026",
+    "place": "Bogotá",
+    "bullets": [
+     "Representé judicialmente a usuarios en 5⁠–⁠6 casos de familia, entre ellos procesos declarativos y procesos ejecutivos de alimentos.",
+     "Elaboré conceptos jurídicos, acciones de tutela y demás escritos requeridos en la atención de los casos asignados.",
+     "Brindé asesoría legal gratuita a personas en situación de vulnerabilidad en brigadas jurídicas comunitarias.",
+     "Participé en la línea de investigación del consultorio sobre los derechos de niños, niñas y adolescentes."
+    ]
+   }
+  ]
+ },
+ "thesis": {
+  "title": "Tesis",
+  "term": "Tesis de grado, 2026-2",
+  "question": "¿Protege el derecho colombiano, de manera eficaz, al consumidor frente a la publicidad que hacen los influenciadores en redes sociales?",
+  "topic": "Publicidad engañosa por omisión del vínculo comercial en la actividad de influenciadores",
+  "summary": "Cuando un influenciador recomienda un producto sin revelar que la marca le paga, el consumidor no sabe que está viendo publicidad. Mi tesis examina si las normas colombianas de protección al consumidor responden de forma eficaz a esa omisión."
+ },
+ "education": {
+  "title": "Formación",
+  "items": [
+   {
+    "title": "Derecho",
+    "org": "Universidad de los Andes",
+    "place": "Bogotá",
+    "dates": "2020 – 2027",
+    "details": [
+     "Último semestre; grado previsto en 2027-2.",
+     "Promedio ponderado acumulado: 4.0 / 5.0.",
+     "Énfasis en derecho tributario, derecho societario, derecho público y propiedad industrial."
+    ]
+   },
+   {
+    "title": "Programa de inglés",
+    "org": "Shafston International College",
+    "place": "Brisbane, Australia",
+    "dates": "2019",
+    "details": []
+   },
+   {
+    "title": "Bachillerato académico",
+    "org": "Colegio Evergreen School",
+    "place": "",
+    "dates": "2018",
+    "details": []
+   }
+  ]
+ },
+ "certifications": {
+  "title": "Certificaciones",
+  "viewCertificate": "Ver certificado",
+  "items": [
+   {
+    "name": "Diplomado en Derecho Tributario",
+    "issuer": "Pontificia Universidad Javeriana Cali",
+    "date": "Sep. – nov. 2026",
+    "detail": "100 horas, modalidad virtual."
+   },
+   {
+    "name": "Finanzas para Abogados",
+    "issuer": "Universidad de los Andes",
+    "date": "",
+    "detail": "Análisis e interpretación del estado de situación financiera y del estado de pérdidas y ganancias."
+   },
+   {
+    "name": "DELF B2",
+    "issuer": "France Éducation International",
+    "date": "2019",
+    "detail": "Diplôme d'études en langue française, nivel B2."
+   }
+  ]
+ },
+ "skills": {
+  "title": "Habilidades",
+  "groups": [
+   {
+    "title": "Práctica jurídica",
+    "items": [
+     "Redacción de conceptos jurídicos",
+     "Acciones de tutela",
+     "Litigio en derecho de familia",
+     "Investigación jurídica",
+     "Análisis de estados financieros"
+    ]
+   },
+   {
+    "title": "Áreas de interés",
+    "items": [
+     "Derecho comercial",
+     "Derecho corporativo",
+     "Derecho tributario",
+     "Derecho público"
+    ]
+   },
+   {
+    "title": "Competencias",
+    "items": [
+     "Pensamiento crítico y analítico",
+     "Resolución de problemas",
+     "Comunicación asertiva",
+     "Trabajo en equipo",
+     "Proactividad"
+    ]
+   }
+  ],
+  "languagesTitle": "Idiomas",
+  "languages": [
+   {
+    "name": "Español",
+    "level": "Nativo"
+   },
+   {
+    "name": "Inglés",
+    "level": "B2"
+   },
+   {
+    "name": "Francés",
+    "level": "B2 (DELF)"
+   }
+  ]
+ },
+ "contact": {
+  "title": "Contacto",
+  "text": "Si tiene una vacante, una práctica o una judicatura en la que pueda aportar, escríbame.",
+  "linkedin": "LinkedIn",
+  "cv": "Descargar CV (PDF)",
+  "cvNote": ""
+ },
+ "footer": {
+  "rights": "Todos los derechos reservados."
+ }
+}

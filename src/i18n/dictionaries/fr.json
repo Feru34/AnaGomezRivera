@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "title": "Ana María Gómez Rivera | Droit",
+  "description": "Étudiante en dernière année de droit à l'Universidad de los Andes, intéressée par le droit commercial, le droit des sociétés, le droit fiscal et le droit public."
+ },
+ "nav": {
+  "about": "Profil",
+  "experience": "Expérience",
+  "thesis": "Mémoire",
+  "education": "Formation",
+  "certifications": "Certifications",
+  "skills": "Compétences",
+  "contact": "Contact"
+ },
+ "a11y": {
+  "toggleTheme": "Basculer entre mode clair et sombre",
+  "switchLanguage": "Changer de langue",
+  "openMenu": "Ouvrir le menu",
+  "closeMenu": "Fermer le menu",
+  "photoOf": "Photo d'Ana María Gómez Rivera",
+  "skipToContent": "Aller au contenu"
+ },
+ "hero": {
+  "role": "Étudiante en dernière année de droit, Universidad de los Andes",
+  "intro": "Je me prépare à exercer en droit commercial, droit des sociétés, droit fiscal et droit public.",
+  "location": "Bogotá, Colombie",
+  "ctaCv": "Télécharger le CV",
+  "ctaContact": "M'écrire"
+ },
+ "about": {
+  "title": "Profil",
+  "paragraphs": [
+   "Je suis étudiante en dernier semestre de droit à l'Universidad de los Andes, avec des spécialisations en droit fiscal, droit des sociétés, droit public et propriété industrielle. Je m'intéresse professionnellement au droit commercial, au droit des sociétés, au droit fiscal et au droit public.",
+   "J'ai effectué un stage d'un an à la clinique juridique de l'Université, dans le domaine du droit de la famille, et j'ai complété ma formation par un diplôme universitaire en droit fiscal de la Pontificia Universidad Javeriana Cali et par le cours Finance pour juristes, où j'ai appris à analyser et à interpréter des états financiers.",
+   "Je me distingue par mon esprit critique et analytique, ma rigueur dans la recherche juridique et une communication claire. Je parle anglais, que j'ai perfectionné à Brisbane, en Australie, et français (DELF B2)."
+  ]
+ },
+ "experience": {
+  "title": "Expérience",
+  "items": [
+   {
+    "org": "Clinique juridique (Consultorio Jurídico)",
+    "institution": "Universidad de los Andes",
+    "role": "Étudiante stagiaire, droit de la famille",
+    "dates": "Janv. 2025 – janv. 2026",
+    "place": "Bogotá",
+    "bullets": [
+     "J'ai représenté en justice des usagers dans 5 à 6 affaires familiales, dont des procédures déclaratives et des procédures d'exécution de pensions alimentaires.",
+     "J'ai rédigé des consultations juridiques, des actions de tutela (recours constitutionnels) et d'autres actes nécessaires au suivi des dossiers.",
+     "J'ai apporté des conseils juridiques gratuits à des personnes en situation de vulnérabilité lors de permanences juridiques solidaires.",
+     "J'ai participé à l'axe de recherche de la clinique consacré aux droits des enfants et des adolescents."
+    ]
+   }
+  ]
+ },
+ "thesis": {
+  "title": "Mémoire",
+  "term": "Mémoire de fin d'études, 2026-2",
+  "question": "Le droit colombien protège-t-il efficacement le consommateur face à la publicité que font les influenceurs sur les réseaux sociaux ?",
+  "topic": "Publicité trompeuse par omission du lien commercial dans l'activité des influenceurs",
+  "summary": "Lorsqu'un influenceur recommande un produit sans révéler que la marque le rémunère, le consommateur ignore qu'il regarde une publicité. Mon mémoire examine si les règles colombiennes de protection du consommateur répondent efficacement à cette omission."
+ },
+ "education": {
+  "title": "Formation",
+  "items": [
+   {
+    "title": "Droit",
+    "org": "Universidad de los Andes",
+    "place": "Bogotá",
+    "dates": "2020 – 2027",
+    "details": [
+     "Dernier semestre ; diplôme prévu au second semestre 2027.",
+     "Moyenne pondérée cumulée : 4,0 / 5,0.",
+     "Spécialisations en droit fiscal, droit des sociétés, droit public et propriété industrielle."
+    ]
+   },
+   {
+    "title": "Programme d'anglais",
+    "org": "Shafston International College",
+    "place": "Brisbane, Australie",
+    "dates": "2019",
+    "details": []
+   },
+   {
+    "title": "Baccalauréat",
+    "org": "Colegio Evergreen School",
+    "place": "",
+    "dates": "2018",
+    "details": []
+   }
+  ]
+ },
+ "certifications": {
+  "title": "Certifications",
+  "viewCertificate": "Voir le certificat",
+  "items": [
+   {
+    "name": "Diplôme universitaire en droit fiscal",
+    "issuer": "Pontificia Universidad Javeriana Cali",
+    "date": "Sept. – nov. 2026",
+    "detail": "100 heures, à distance."
+   },
+   {
+    "name": "Finance pour juristes",
+    "issuer": "Universidad de los Andes",
+    "date": "",
+    "detail": "Analyse et interprétation du bilan et du compte de résultat."
+   },
+   {
+    "name": "DELF B2",
+    "issuer": "France Éducation International",
+    "date": "2019",
+    "detail": "Diplôme d'études en langue française, niveau B2."
+   }
+  ]
+ },
+ "skills": {
+  "title": "Compétences",
+  "groups": [
+   {
+    "title": "Pratique juridique",
+    "items": [
+     "Rédaction de consultations juridiques",
+     "Actions de tutela",
+     "Contentieux en droit de la famille",
+     "Recherche juridique",
+     "Analyse d'états financiers"
+    ]
+   },
+   {
+    "title": "Domaines d'intérêt",
+    "items": [
+     "Droit commercial",
+     "Droit des sociétés",
+     "Droit fiscal",
+     "Droit public"
+    ]
+   },
+   {
+    "title": "Qualités",
+    "items": [
+     "Esprit critique et analytique",
+     "Résolution de problèmes",
+     "Communication claire",
+     "Travail en équipe",
+     "Esprit d'initiative"
+    ]
+   }
+  ],
+  "languagesTitle": "Langues",
+  "languages": [
+   {
+    "name": "Espagnol",
+    "level": "Langue maternelle"
+   },
+   {
+    "name": "Anglais",
+    "level": "B2"
+   },
+   {
+    "name": "Français",
+    "level": "B2 (DELF)"
+   }
+  ]
+ },
+ "contact": {
+  "title": "Contact",
+  "text": "Si vous avez un poste ou un stage où je peux apporter ma contribution, écrivez-moi.",
+  "linkedin": "LinkedIn",
+  "cv": "Télécharger le CV (PDF)",
+  "cvNote": "Le CV est en espagnol."
+ },
+ "footer": {
+  "rights": "Tous droits réservés."
+ }
+}

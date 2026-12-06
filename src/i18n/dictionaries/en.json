@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "title": "Ana María Gómez Rivera | Law",
+  "description": "Final-year law student at Universidad de los Andes, focused on commercial, corporate, tax and public law."
+ },
+ "nav": {
+  "about": "Profile",
+  "experience": "Experience",
+  "thesis": "Thesis",
+  "education": "Education",
+  "certifications": "Certifications",
+  "skills": "Skills",
+  "contact": "Contact"
+ },
+ "a11y": {
+  "toggleTheme": "Switch between light and dark mode",
+  "switchLanguage": "Change language",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "photoOf": "Photo of Ana María Gómez Rivera",
+  "skipToContent": "Skip to content"
+ },
+ "hero": {
+  "role": "Final-year law student, Universidad de los Andes",
+  "intro": "Preparing to practise commercial, corporate, tax and public law.",
+  "location": "Bogotá, Colombia",
+  "ctaCv": "Download CV",
+  "ctaContact": "Email me"
+ },
+ "about": {
+  "title": "Profile",
+  "paragraphs": [
+   "I am a final-year law student at Universidad de los Andes, with concentrations in tax law, company law, public law and industrial property. My professional interest lies in commercial, corporate, tax and public law.",
+   "I completed a one-year placement at the University's Legal Aid Clinic, in the family law area, and broadened my training with a Diploma in Tax Law from Pontificia Universidad Javeriana Cali and the course Finance for Lawyers, where I learned to analyse and interpret financial statements.",
+   "I bring critical and analytical thinking, rigour in legal research and clear communication. I speak English, which I improved while studying in Brisbane, Australia, and French (DELF B2)."
+  ]
+ },
+ "experience": {
+  "title": "Experience",
+  "items": [
+   {
+    "org": "Legal Aid Clinic (Consultorio Jurídico)",
+    "institution": "Universidad de los Andes",
+    "role": "Student practitioner, family law",
+    "dates": "Jan 2025 – Jan 2026",
+    "place": "Bogotá",
+    "bullets": [
+     "Represented clients in court in 5⁠–⁠6 family law cases, including declaratory proceedings and child support enforcement proceedings.",
+     "Drafted legal opinions, tutela actions (constitutional rights claims) and other filings required for the cases assigned to me.",
+     "Gave free legal advice to people in vulnerable situations during community legal aid outreach days.",
+     "Took part in the clinic's research line on the rights of children and adolescents."
+    ]
+   }
+  ]
+ },
+ "thesis": {
+  "title": "Thesis",
+  "term": "Undergraduate thesis, 2026-2",
+  "question": "Does Colombian law effectively protect consumers from the advertising that influencers publish on social media?",
+  "topic": "Misleading advertising through undisclosed commercial ties in influencer marketing",
+  "summary": "When an influencer recommends a product without disclosing that the brand pays them, the consumer does not know they are looking at an ad. My thesis examines whether Colombian consumer protection rules respond effectively to that omission."
+ },
+ "education": {
+  "title": "Education",
+  "items": [
+   {
+    "title": "Law (LL.B. equivalent)",
+    "org": "Universidad de los Andes",
+    "place": "Bogotá",
+    "dates": "2020 – 2027",
+    "details": [
+     "Final semester; expected graduation in the second half of 2027.",
+     "Cumulative weighted GPA: 4.0 / 5.0.",
+     "Concentrations in tax law, company law, public law and industrial property."
+    ]
+   },
+   {
+    "title": "English language programme",
+    "org": "Shafston International College",
+    "place": "Brisbane, Australia",
+    "dates": "2019",
+    "details": []
+   },
+   {
+    "title": "High school diploma",
+    "org": "Colegio Evergreen School",
+    "place": "",
+    "dates": "2018",
+    "details": []
+   }
+  ]
+ },
+ "certifications": {
+  "title": "Certifications",
+  "viewCertificate": "View certificate",
+  "items": [
+   {
+    "name": "Diploma in Tax Law",
+    "issuer": "Pontificia Universidad Javeriana Cali",
+    "date": "Sep – Nov 2026",
+    "detail": "100 hours, online."
+   },
+   {
+    "name": "Finance for Lawyers",
+    "issuer": "Universidad de los Andes",
+    "date": "",
+    "detail": "Analysis and interpretation of the balance sheet and the income statement."
+   },
+   {
+    "name": "DELF B2",
+    "issuer": "France Éducation International",
+    "date": "2019",
+    "detail": "Diplôme d'études en langue française, level B2."
+   }
+  ]
+ },
+ "skills": {
+  "title": "Skills",
+  "groups": [
+   {
+    "title": "Legal practice",
+    "items": [
+     "Drafting legal opinions",
+     "Tutela actions",
+     "Family law litigation",
+     "Legal research",
+     "Financial statement analysis"
+    ]
+   },
+   {
+    "title": "Areas of interest",
+    "items": [
+     "Commercial law",
+     "Corporate law",
+     "Tax law",
+     "Public law"
+    ]
+   },
+   {
+    "title": "Strengths",
+    "items": [
+     "Critical and analytical thinking",
+     "Problem solving",
+     "Clear communication",
+     "Teamwork",
+     "Initiative"
+    ]
+   }
+  ],
+  "languagesTitle": "Languages",
+  "languages": [
+   {
+    "name": "Spanish",
+    "level": "Native"
+   },
+   {
+    "name": "English",
+    "level": "B2"
+   },
+   {
+    "name": "French",
+    "level": "B2 (DELF)"
+   }
+  ]
+ },
+ "contact": {
+  "title": "Contact",
+  "text": "If you have a position or internship where I can contribute, please get in touch.",
+  "linkedin": "LinkedIn",
+  "cv": "Download CV (PDF)",
+  "cvNote": "The CV is in Spanish."
+ },
+ "footer": {
+  "rights": "All rights reserved."
+ }
+}
