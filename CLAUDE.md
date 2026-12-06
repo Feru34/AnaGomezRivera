@@ -20,8 +20,8 @@ light/dark via `next-themes`, fully static (SSG). The technical skeleton was cop
 - **i18n is hand-rolled.** Routes under `src/app/[locale]/`; `src/proxy.ts` redirects `/` by
   `Accept-Language`. `es.json` is the schema for `Dictionary`: keep `es/en/fr.json` structurally identical.
 - **Content split:** language-independent facts (email, LinkedIn, file paths, image sizes) in
-  `src/content/profile.ts`; every visible string in the dictionaries. `profile.linkedin` is empty
-  until confirmed, and the LinkedIn button is hidden while it is empty.
+  `src/content/profile.ts`; every visible string in the dictionaries. The LinkedIn button is hidden
+  if `profile.linkedin` is empty.
 - **Certifications:** the first dictionary item (tax law diploma) is the one shown with the scanned
   certificate (`certificateImage`). Keep it first. The ID number on the scan is covered on purpose.
 - **Design tokens** live in `src/app/globals.css` (`@theme`): noche, marino, oro, oro-claro,

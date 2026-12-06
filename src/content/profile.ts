@@ -3,8 +3,8 @@ export const profile = {
   name: "Ana María Gómez Rivera",
   shortName: "Ana María Gómez",
   email: "anamariagomezrivera4@gmail.com",
-  /** Empty until the profile URL is confirmed; the link is hidden while empty. */
-  linkedin: "",
+  /** The LinkedIn button is hidden while this is empty. */
+  linkedin: "https://www.linkedin.com/in/anagomezrivera10",
   cv: "/assets/docs/cv-ana-maria-gomez-rivera.pdf",
   photo: {
     src: "/assets/images/ana-maria-gomez-rivera.jpg",
